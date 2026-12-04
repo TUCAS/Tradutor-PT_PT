@@ -237,7 +237,7 @@ def create_translation_job(file_path: str, glossary: dict | None = None) -> dict
         sid=f"{job_id}:{i:06d}"
         c.execute("INSERT INTO segments(id,job_id,ordinal,locator,source_text) VALUES(?,?,?,?,?)",(sid,job_id,i,json.dumps(s["locator"],ensure_ascii=False),s["text"]))
     c.commit(); c.close()
-    return {"job_id":job_id,"file_name":p.name,"total_segments":len(segs),"status":"extracted","warnings":warnings,"next_step":"Use get_translation_batch para obter segmentos e traduzir; depois submeta as traduções com save_translation_batch."}
+    return {"job_id":job_id,"file_name":p.name,"total_segments":len(segs),"status":"extracted","warnings":warnings,"next_step":"Use get_translation_batch uma vez para obter o primeiro lote. Traduza-o e use save_and_get_next_batch para guardar e obter o lote seguinte; repita até next_batch.segments estar vazio."}
 
 
 def _get_translation_batch_data(c, job_id: str, batch_size: int) -> dict:
