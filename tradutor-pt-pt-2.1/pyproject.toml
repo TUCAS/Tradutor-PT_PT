@@ -1,6 +1,6 @@
 [project]
 name = "tradutor-pt-pt-mcp"
-version = "2.1.1"
+version = "2.1.2"
 description = "Servidor MCP local para processamento documental otimizado do Tradutor PT-PT"
 requires-python = ">=3.10"
 dependencies = [

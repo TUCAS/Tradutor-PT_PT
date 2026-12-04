@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tradutor-pt-pt",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "description": "Tradução documental fiel para Português Europeu, com menos chamadas MCP, progresso retomável, glossário e exportação controlada.",
   "author": {"name": "Duarte Calqueiro"},
   "keywords": ["tradução", "Português Europeu", "PT-PT", "PDF", "Word", "PowerPoint", "Excel", "MCP", "documentos"],
