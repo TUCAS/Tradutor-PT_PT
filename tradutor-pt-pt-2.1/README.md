@@ -8,7 +8,7 @@ Servidor MCP local de processamento documental. A versão 2.1 reduz trabalho rep
 - O servidor MCP local extrai e segmenta o documento, guarda o progresso e o glossário em SQLite, executa verificações e exporta ficheiros.
 - A base de dados translator_jobs.sqlite3 fica na pasta de trabalho.
 - O servidor só lê ficheiros dentro de TRANSLATOR_WORKSPACE, por defeito ~/TradutorPTPT.
-- O servidor não chama uma API de tradução nem controla a concorrência das inferências do modelo.
+- O servidor não chama uma API de tradução nem controla a concorrência das inferências do modelo. O SDK MCP está limitado à série 1.x porque o servidor usa FastMCP, removido na série 2.x.
 
 ## Fluxo MCP recomendado
 

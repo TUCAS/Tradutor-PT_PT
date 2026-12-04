@@ -16,7 +16,7 @@
     ]
   },
   "name": "tradutor-pt-pt",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Tradu\u00e7\u00e3o documental fiel para Portugu\u00eas Europeu, com processamento por blocos, gest\u00e3o de progresso, gloss\u00e1rio e exporta\u00e7\u00e3o controlada.",
   "author": {
     "name": "Duarte Calqueiro"
