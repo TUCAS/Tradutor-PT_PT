@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "tradutor-pt-pt-document-engine": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/server/server.py"
+      ],
+      "env": {},
+      "cwd": "${PLUGIN_ROOT}"
+    }
+  }
+}

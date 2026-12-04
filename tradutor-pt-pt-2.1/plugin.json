@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tradutor-pt-pt",
+  "version": "2.1.0",
+  "description": "Tradução documental fiel para Português Europeu, com menos chamadas MCP, progresso retomável, glossário e exportação controlada.",
+  "author": {"name": "Duarte Calqueiro"},
+  "keywords": ["tradução", "Português Europeu", "PT-PT", "PDF", "Word", "PowerPoint", "Excel", "MCP", "documentos"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Tradutor PT-PT",
+        "shortDescription": "Tradução documental PT-PT",
+        "longDescription": "Traduz documentos para Português Europeu com fidelidade semântica, glossário, processamento retomável por blocos e menos chamadas MCP. A reconstrução do formato original depende do formato e das ferramentas instaladas.",
+        "developerName": "Duarte Calqueiro",
+        "category": "Productivity",
+        "capabilities": ["Files", "Interactive"],
+        "defaultPrompt": [
+          "Traduz este documento integralmente para Português Europeu, de forma fiel ao original, e entrega também uma versão Word.",
+          "Analisa este ficheiro, identifica o idioma e a estrutura e prepara a tradução integral para Português Europeu.",
+          "Revê esta tradução para garantir fidelidade semântica, terminologia consistente e português de Portugal natural."
+        ]
+      }
+    }
+  }
+}

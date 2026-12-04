@@ -1,0 +1,37 @@
+{
+  "interface": {
+    "displayName": "Tradutor PT-PT",
+    "shortDescription": "Tradu\u00e7\u00e3o documental PT-PT",
+    "longDescription": "Traduz documentos para Portugu\u00eas Europeu com fidelidade sem\u00e2ntica, gloss\u00e1rio, processamento retom\u00e1vel por blocos, controlo de qualidade e exporta\u00e7\u00e3o documental. A reconstru\u00e7\u00e3o do formato original depende do formato e das ferramentas instaladas.",
+    "developerName": "Duarte Calqueiro",
+    "category": "Productivity",
+    "capabilities": [
+      "Files",
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Traduz este documento integralmente para Portugu\u00eas Europeu, de forma fiel ao original, e entrega tamb\u00e9m uma vers\u00e3o Word.",
+      "Analisa este ficheiro, identifica o idioma e a estrutura e prepara a tradu\u00e7\u00e3o integral para Portugu\u00eas Europeu.",
+      "Rev\u00ea esta tradu\u00e7\u00e3o para garantir fidelidade sem\u00e2ntica, terminologia consistente e portugu\u00eas de Portugal natural."
+    ]
+  },
+  "name": "tradutor-pt-pt",
+  "version": "2.1.0",
+  "description": "Tradu\u00e7\u00e3o documental fiel para Portugu\u00eas Europeu, com processamento por blocos, gest\u00e3o de progresso, gloss\u00e1rio e exporta\u00e7\u00e3o controlada.",
+  "author": {
+    "name": "Duarte Calqueiro"
+  },
+  "keywords": [
+    "tradu\u00e7\u00e3o",
+    "Portugu\u00eas Europeu",
+    "PT-PT",
+    "PDF",
+    "Word",
+    "PowerPoint",
+    "Excel",
+    "MCP",
+    "documentos"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
